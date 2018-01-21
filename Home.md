@@ -3,10 +3,10 @@ Blockworld_Whitepaper_CN（初稿）
 
 1.概述:
 1.1采用平行链架构，一个全局账户可以自由选择加入或者退出多条链:
-
+https://pbs.twimg.com/media/DUDWl1LVoAApySl.jpg:large
 （图：01）
 1.2每一条链采用分层架构，共分为Economic Layer和Social Layer两层:
-
+https://pbs.twimg.com/media/DUDWzIIUMAEZS1F.jpg:large
 （图：02）
 每一个节点运行BVM虚拟机，在BVM之上可以运行多条链，并且链与链之间通道隔离，但是又可以通过全局账户进行资产转移。
 
@@ -17,11 +17,11 @@ Blockworld_Whitepaper_CN（初稿）
 要读懂本白皮书你需要理解以下几个经济学观点：
 2.2.1货币最本质的功能只有交易媒介，其他的功能全部派生自交易媒介,因此Economic layer的目的是创造出一个具有交易媒介属性的数字货币，而不是BTC这样的数字资产。
 2.2.2把一个经济体中的每一个人独立来看，人与人之间的关系最本质的是交换。
-
+https://pbs.twimg.com/media/DUDW54gUMAAUPUS.jpg:large
 （图：03）
 2.2.3随着科技的进步，人类的劳动生产率逐步提高，货币的发行量需要越来越大。货币的增发速度跟上社会的生产率的提升速度，就可以达到没有通胀和通缩。
 2.2.4一个经济系统中每一个个体的财富，不是取决于于他自己有多少个代币，而是取决于他的个人财富占社会总财富的占比。
-
+https://pbs.twimg.com/media/DUDXAwQVMAAs8ZP.jpg:large
 （图：04）
 
 2.3细则：
